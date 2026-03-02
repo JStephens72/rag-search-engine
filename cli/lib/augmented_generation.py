@@ -84,6 +84,34 @@ Answer:"""
     response = client.models.generate_content(model=model, contents=prompt)
     return (response.text or "").strip()
 
+def generate_answer_to_question(search_results: list[dict], query: str, limit: int = DEFAULT_SEARCH_LIMIT) -> str:
+    context = ""
+
+    for result in search_results:
+        context += f"{result['title']}: {result['document']}\n\n"
+
+    prompt = f"""Answer the user's question based on the provided movies that are available on Hoopla.
+
+This should be tailored to Hoopla users. Hoopla is a movie streaming service.
+
+Question: {query}
+
+Documents:
+{context}
+
+Instructions:
+- Answer questions directly and concisely
+- Be casual and conversational
+- Don't be cringe or hype-y
+- Talk like a normal person would in a chat conversation
+
+Answer:"""
+    
+    response = client.models.generate_content(model=model, contents=prompt)
+    return (response.text or "").strip()
+
+    
+
 def rag(query: str, limit: int = DEFAULT_SEARCH_LIMIT) -> dict:
     movies = load_movies()
     hybrid_search = HybridSearch(movies)
@@ -146,6 +174,26 @@ def citations_command(query: str, limit: int = DEFAULT_SEARCH_LIMIT) -> dict:
         }
     
     answer = generate_answer_with_citations(search_results, query, limit)
+
+    return {
+        "query": query,
+        "search_results": search_results[:limit],
+        "answer": answer,
+    }
+
+def question_command(query: str, limit: int=DEFAULT_SEARCH_LIMIT) -> dict:
+    movies = load_movies()
+    hybrid_search = HybridSearch(movies)
+
+    search_results = hybrid_search.rrf_search(query, k=RRF_K, limit = limit * SEARCH_MULTIPLIER)
+
+    if not search_results:
+        return {
+            "query": query,
+            "error": "No results found"
+        }
+    
+    answer = generate_answer_to_question(search_results, query, limit)
 
     return {
         "query": query,

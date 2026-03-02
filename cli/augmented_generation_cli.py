@@ -8,6 +8,7 @@ from lib.augmented_generation import (
     rag_command,
     summarize_command,
     citations_command,
+    question_command,
 )
 
 
@@ -69,6 +70,16 @@ def main():
                 print(f"  - {document['title']}")
             print()
             print("LLM Answer:")
+            print(f"{result['answer']}")
+
+        case "question":
+            result = question_command(args.query, args.limit)
+
+            print("Search Results:")
+            for document in result["search_results"]:
+                print(f"  - {document['title']}")
+            print()
+            print("Answer:")
             print(f"{result['answer']}")
 
         case _:
