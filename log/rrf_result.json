@@ -1,0 +1,277 @@
+[
+    {
+        "id": 4325,
+        "title": "Anjali",
+        "document": "The film revolves around a family of four \\u2013 a young civil engineer Shekar (Raghuvaran), his wif",
+        "score": 0.025,
+        "metadata": {
+            "rrf_score": 0.024827586206896554,
+            "bm25_rank": 27,
+            "semantic_rank": 15
+        }
+    },
+    {
+        "id": 4641,
+        "title": "The Spy Next Door",
+        "document": "The movie starts off with a montage of fights and stunts from Chan's older movies including The Tuxe",
+        "score": 0.023,
+        "metadata": {
+            "rrf_score": 0.023376937984496124,
+            "bm25_rank": 4,
+            "semantic_rank": 69
+        }
+    },
+    {
+        "id": 1619,
+        "title": "Kung Pow: Enter the Fist",
+        "document": "The movie is a parody of classic kung fu movies and features footage from the 1975 film Hu hao shuan",
+        "score": 0.023,
+        "metadata": {
+            "rrf_score": 0.022903412377096588,
+            "bm25_rank": 5,
+            "semantic_rank": 73
+        }
+    },
+    {
+        "id": 320,
+        "title": "The Octagon",
+        "document": "A martial artist (Chuck Norris) must stop a group of terrorists trained in the ninja style by his ha",
+        "score": 0.022,
+        "metadata": {
+            "rrf_score": 0.022363071035637408,
+            "bm25_rank": 14,
+            "semantic_rank": 53
+        }
+    },
+    {
+        "id": 1720,
+        "title": "The Fighter",
+        "document": "As a welterweight from the wrong side of the tracks, Dickie Eklund is the pride of working class Low",
+        "score": 0.022,
+        "metadata": {
+            "rrf_score": 0.022081413210445468,
+            "bm25_rank": 2,
+            "semantic_rank": 108
+        }
+    },
+    {
+        "id": 1361,
+        "title": "Korkusuz",
+        "document": "The film begins with Huo Yuanjia fighting and defeating three Westerners: a British boxer, a Belgian",
+        "score": 0.02,
+        "metadata": {
+            "rrf_score": 0.020475075276012045,
+            "bm25_rank": 185,
+            "semantic_rank": 1
+        }
+    },
+    {
+        "id": 166,
+        "title": "La antena",
+        "document": "The movie begins with a pair of hands typing on a typewriter. The denizens of a nameless city \"in th",
+        "score": 0.02,
+        "metadata": {
+            "rrf_score": 0.020422824302134646,
+            "bm25_rank": 52,
+            "semantic_rank": 27
+        }
+    },
+    {
+        "id": 1085,
+        "title": "Lake Dead",
+        "document": "Three sisters venture out to the home of their recently deceased grandfather, along with a few of th",
+        "score": 0.02,
+        "metadata": {
+            "rrf_score": 0.020210268449525365,
+            "bm25_rank": 41,
+            "semantic_rank": 37
+        }
+    },
+    {
+        "id": 4339,
+        "title": "3 Ninjas",
+        "document": "Every year, 12-year old Samuel, 12-year old Jeffrey and 8-year old Michael Douglas visit their Japan",
+        "score": 0.019,
+        "metadata": {
+            "rrf_score": 0.019237175216522316,
+            "bm25_rank": 19,
+            "semantic_rank": 92
+        }
+    },
+    {
+        "id": 845,
+        "title": "Once Were Warriors",
+        "document": "This film is about a Maori family living in Auckland, New Zealand. The parents, Beth and Jake Heke, ",
+        "score": 0.019,
+        "metadata": {
+            "rrf_score": 0.01905352711804325,
+            "bm25_rank": 64,
+            "semantic_rank": 31
+        }
+    },
+    {
+        "id": 3290,
+        "title": "Tiptoes",
+        "document": "The movie begins with Rolfe (Oldman) and Maurice (Dinklage) riding trikes down the highway intersper",
+        "score": 0.019,
+        "metadata": {
+            "rrf_score": 0.018770764119601328,
+            "bm25_rank": 26,
+            "semantic_rank": 80
+        }
+    },
+    {
+        "id": 3465,
+        "title": "Monster Brawl",
+        "document": "The film depicts a wrestling-style fight to the death set inside an abandoned and cursed graveyard, ",
+        "score": 0.018,
+        "metadata": {
+            "rrf_score": 0.01782960315967651,
+            "bm25_rank": 349,
+            "semantic_rank": 5
+        }
+    },
+    {
+        "id": 579,
+        "title": "Eulogy",
+        "document": "The film opens with Kate Collins walking up to a house. She knocks and a woman answers the door. Kat",
+        "score": 0.017,
+        "metadata": {
+            "rrf_score": 0.017155523167547215,
+            "bm25_rank": 6,
+            "semantic_rank": 439
+        }
+    },
+    {
+        "id": 4282,
+        "title": "Curfew",
+        "document": "The Movieweb website provides a terse synopsis: \"Two escaped brothers track down the people who sent",
+        "score": 0.017,
+        "metadata": {
+            "rrf_score": 0.01714104996837445,
+            "bm25_rank": 25,
+            "semantic_rank": 126
+        }
+    },
+    {
+        "id": 3631,
+        "title": "Slap Shot 2: Breaking the Ice",
+        "document": "25 years after the events of the first film, the Charlestown Chiefs are still languishing in Pennsyl",
+        "score": 0.017,
+        "metadata": {
+            "rrf_score": 0.017108750205211194,
+            "bm25_rank": 1,
+            "semantic_rank": 1338
+        }
+    },
+    {
+        "id": 4845,
+        "title": "C'eravamo tanto amati",
+        "document": "Gianni, Antonio and Nicola were resistant during the war, sharing everything like brothers. After th",
+        "score": 0.017,
+        "metadata": {
+            "rrf_score": 0.017083333333333332,
+            "bm25_rank": 36,
+            "semantic_rank": 90
+        }
+    },
+    {
+        "id": 3385,
+        "title": "The Spiderwick Chronicles",
+        "document": "The film opens with Arthur Spiderwick (David Strathairn) walking hurriedly into his study. The room ",
+        "score": 0.017,
+        "metadata": {
+            "rrf_score": 0.016913387871704974,
+            "bm25_rank": 393,
+            "semantic_rank": 8
+        }
+    },
+    {
+        "id": 2753,
+        "title": "V/H/S/2",
+        "document": "Tape 49/frame narrativeThis story follows two private investigators, Larry and Ayesha, as they inves",
+        "score": 0.017,
+        "metadata": {
+            "rrf_score": 0.016566095195127452,
+            "bm25_rank": 2228,
+            "semantic_rank": 2
+        }
+    },
+    {
+        "id": 1004,
+        "title": "War",
+        "document": "In San Francisco, FBI Agents John Crawford (Jason Statham) and Tom Lone (Terry Chen) are at a Dock W",
+        "score": 0.016,
+        "metadata": {
+            "rrf_score": 0.016403519851795712,
+            "bm25_rank": 3,
+            "semantic_rank": 1825
+        }
+    },
+    {
+        "id": 3234,
+        "title": "The Punisher",
+        "document": "One night in Tampa, Florida, Mickey Duka leads the young Bobby Saint to an arms deal. The deal is br",
+        "score": 0.016,
+        "metadata": {
+            "rrf_score": 0.01633333333333333,
+            "bm25_rank": 60,
+            "semantic_rank": 65
+        }
+    },
+    {
+        "id": 771,
+        "title": "Let's Be Cops",
+        "document": "The film opens with Ryan (Jake Jonshon) singing karaoke to Justin (Damon Wayons, Jr) in a pizza plac",
+        "score": 0.016,
+        "metadata": {
+            "rrf_score": 0.016291666666666666,
+            "bm25_rank": 1440,
+            "semantic_rank": 4
+        }
+    },
+    {
+        "id": 3957,
+        "title": "Magic Kid",
+        "document": "The film is about Kevin Ryan, an 11-year-old karate-champion from Kalamazoo, Michigan, who spends hi",
+        "score": 0.016,
+        "metadata": {
+            "rrf_score": 0.01608890533761,
+            "bm25_rank": 4572,
+            "semantic_rank": 3
+        }
+    },
+    {
+        "id": 2769,
+        "title": "Mike and Dave Need Wedding Dates",
+        "document": "The film starts with Mike Stangle (Adam Devine) trying to sell liquor to a bar owner named Randy (Ma",
+        "score": 0.016,
+        "metadata": {
+            "rrf_score": 0.01593644450787308,
+            "bm25_rank": 1214,
+            "semantic_rank": 6
+        }
+    },
+    {
+        "id": 1259,
+        "title": "La svastica nel ventre",
+        "document": "The film opens with Hanna and her German soldier boyfriend making love in a field in the days before",
+        "score": 0.016,
+        "metadata": {
+            "rrf_score": 0.01582708638951321,
+            "bm25_rank": 1049,
+            "semantic_rank": 7
+        }
+    },
+    {
+        "id": 4001,
+        "title": "Three the Hard Way",
+        "document": "Three The Hard Way was released in 1974 and is considered one of the classic action movies of the bl",
+        "score": 0.016,
+        "metadata": {
+            "rrf_score": 0.015574650912996778,
+            "bm25_rank": 54,
+            "semantic_rank": 87
+        }
+    }
+]
